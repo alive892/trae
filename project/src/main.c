@@ -1,12 +1,13 @@
 #include "graph.h"
 #include <stdio.h>
+#include <windows.h>   // 解决 Windows 控制台 UTF-8 乱码
 
 void printMenu() {
     printf("\n========================================\n");
-    printf("       景区规划系统\n");
+    printf("       景区规划系统（邻接表）\n");
     printf("========================================\n");
     printf("  1. 创建景区图\n");
-    printf("  2. 显示景区图\n");
+    printf("  2. 显示景区图（邻接表）\n");
     printf("  3. 显示景点列表\n");
     printf("  4. 添加景点\n");
     printf("  5. 添加路径\n");
@@ -16,8 +17,12 @@ void printMenu() {
 }
 
 int main() {
-    ScenicSystem sys;
-    initSystem(&sys);
+    // 解决中文乱码（Windows 终端）
+    SetConsoleOutputCP(65001);
+    SetConsoleCP(65001);
+
+    GraphList g;
+    initGraph(&g);
 
     int choice;
     char name[MAX_NAME];
@@ -29,24 +34,24 @@ int main() {
 
         switch (choice) {
             case 1:
-                createScenic(&sys);
+                createGraph(&g);
                 break;
             case 2:
-                displayScenic(&sys);
+                printGraph(&g);
                 break;
             case 3:
-                showVertices(&sys);
+                showVertices(&g);
                 break;
             case 4:
                 printf("请输入新景点名称: ");
                 scanf("%s", name);
-                if (addVertex(&sys, name) == 0)
+                if (addVertex(&g, name) != -1)
                     printf("✅ 景点 %s 添加成功！\n", name);
                 break;
             case 5:
-                printf("请输入起点 终点 权值: ");
+                printf("请输入起点编号 终点编号 权值: ");
                 scanf("%d %d %d", &from, &to, &weight);
-                if (addEdge(&sys, from, to, weight) == 0)
+                if (addEdge(&g, from, to, weight) == 0)
                     printf("✅ 路径添加成功！\n");
                 break;
             case 0:
@@ -54,7 +59,6 @@ int main() {
                 return 0;
             default:
                 printf("无效选择，请重新输入！\n");
-                printf("结束\n");
         }
     }
     return 0;

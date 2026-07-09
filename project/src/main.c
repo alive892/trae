@@ -54,6 +54,7 @@ int main() {
                 return 0;
             default:
                 printf("无效选择，请重新输入！\n");
+                printf("结束\n");
         }
     }
     return 0;

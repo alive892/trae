@@ -1,0 +1,3 @@
+D:/trae/build/CMakeFiles/graph_app.dir
+D:/trae/build/CMakeFiles/edit_cache.dir
+D:/trae/build/CMakeFiles/rebuild_cache.dir

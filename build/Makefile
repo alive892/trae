@@ -176,6 +176,30 @@ src/graph_algo.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_algo.c.s
 .PHONY : src/graph_algo.c.s
 
+src/graph_io.obj: src/graph_io.c.obj
+.PHONY : src/graph_io.obj
+
+# target to build an object file
+src/graph_io.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_io.c.obj
+.PHONY : src/graph_io.c.obj
+
+src/graph_io.i: src/graph_io.c.i
+.PHONY : src/graph_io.i
+
+# target to preprocess a source file
+src/graph_io.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_io.c.i
+.PHONY : src/graph_io.c.i
+
+src/graph_io.s: src/graph_io.c.s
+.PHONY : src/graph_io.s
+
+# target to generate assembly for a file
+src/graph_io.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_io.c.s
+.PHONY : src/graph_io.c.s
+
 src/graph_mst.obj: src/graph_mst.c.obj
 .PHONY : src/graph_mst.obj
 
@@ -263,6 +287,9 @@ help:
 	@echo ... src/graph_algo.obj
 	@echo ... src/graph_algo.i
 	@echo ... src/graph_algo.s
+	@echo ... src/graph_io.obj
+	@echo ... src/graph_io.i
+	@echo ... src/graph_io.s
 	@echo ... src/graph_mst.obj
 	@echo ... src/graph_mst.i
 	@echo ... src/graph_mst.s

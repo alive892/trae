@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/trae/project/src/graph.c" "CMakeFiles/graph_app.dir/src/graph.c.obj" "gcc" "CMakeFiles/graph_app.dir/src/graph.c.obj.d"
   "D:/trae/project/src/graph_algo.c" "CMakeFiles/graph_app.dir/src/graph_algo.c.obj" "gcc" "CMakeFiles/graph_app.dir/src/graph_algo.c.obj.d"
+  "D:/trae/project/src/graph_io.c" "CMakeFiles/graph_app.dir/src/graph_io.c.obj" "gcc" "CMakeFiles/graph_app.dir/src/graph_io.c.obj.d"
   "D:/trae/project/src/graph_mst.c" "CMakeFiles/graph_app.dir/src/graph_mst.c.obj" "gcc" "CMakeFiles/graph_app.dir/src/graph_mst.c.obj.d"
   "D:/trae/project/src/graph_shortest.c" "CMakeFiles/graph_app.dir/src/graph_shortest.c.obj" "gcc" "CMakeFiles/graph_app.dir/src/graph_shortest.c.obj.d"
   "D:/trae/project/src/main.c" "CMakeFiles/graph_app.dir/src/main.c.obj" "gcc" "CMakeFiles/graph_app.dir/src/main.c.obj.d"

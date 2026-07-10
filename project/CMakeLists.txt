@@ -11,6 +11,7 @@ set(SOURCES
     src/graph_algo.c
     src/graph_shortest.c
     src/graph_mst.c
+    src/graph_io.c
 )
 
 add_executable(graph_app ${SOURCES})

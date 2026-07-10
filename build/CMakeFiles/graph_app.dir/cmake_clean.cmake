@@ -3,6 +3,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/graph_app.dir/src/graph.c.obj.d"
   "CMakeFiles/graph_app.dir/src/graph_algo.c.obj"
   "CMakeFiles/graph_app.dir/src/graph_algo.c.obj.d"
+  "CMakeFiles/graph_app.dir/src/graph_io.c.obj"
+  "CMakeFiles/graph_app.dir/src/graph_io.c.obj.d"
   "CMakeFiles/graph_app.dir/src/graph_mst.c.obj"
   "CMakeFiles/graph_app.dir/src/graph_mst.c.obj.d"
   "CMakeFiles/graph_app.dir/src/graph_shortest.c.obj"

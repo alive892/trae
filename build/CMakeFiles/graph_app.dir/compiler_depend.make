@@ -54,6 +54,33 @@ CMakeFiles/graph_app.dir/src/graph_algo.c.obj: D:/trae/project/src/graph_algo.c 
   D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/lib/gcc/i686-w64-mingw32/15.2.0/include/mm_malloc.h \
   D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/lib/gcc/i686-w64-mingw32/15.2.0/include/syslimits.h
 
+CMakeFiles/graph_app.dir/src/graph_io.c.obj: D:/trae/project/src/graph_io.c \
+  D:/trae/project/include/graph.h \
+  D:/trae/project/include/graph_io.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_mingw.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_mingw_mac.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_mingw_off_t.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_mingw_secapi.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/corecrt.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/corecrt_stdio_config.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/corecrt_wstdlib.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/crtdefs.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/errno.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/limits.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/malloc.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/sdks/_mingw_ddk.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/sec_api/stdio_s.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/sec_api/stdlib_s.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/sec_api/string_s.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/stdio.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/stdlib.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/string.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/swprintf.inl \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/vadefs.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/lib/gcc/i686-w64-mingw32/15.2.0/include/limits.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/lib/gcc/i686-w64-mingw32/15.2.0/include/mm_malloc.h \
+  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/lib/gcc/i686-w64-mingw32/15.2.0/include/syslimits.h
+
 CMakeFiles/graph_app.dir/src/graph_mst.c.obj: D:/trae/project/src/graph_mst.c \
   D:/trae/project/include/graph.h \
   D:/trae/project/include/graph_mst.h \
@@ -111,6 +138,7 @@ CMakeFiles/graph_app.dir/src/graph_shortest.c.obj: D:/trae/project/src/graph_sho
 CMakeFiles/graph_app.dir/src/main.c.obj: D:/trae/project/src/main.c \
   D:/trae/project/include/graph.h \
   D:/trae/project/include/graph_algo.h \
+  D:/trae/project/include/graph_io.h \
   D:/trae/project/include/graph_mst.h \
   D:/trae/project/include/graph_shortest.h \
   D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_bsd_types.h \
@@ -294,8 +322,6 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/winsvc.h:
 
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/winsmcrd.h:
-
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/winreg.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/winperf.h:
@@ -350,7 +376,11 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/rpcsal.h:
 
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/errhandlingapi.h:
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/stringapiset.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/rpcnterr.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/rpcnsip.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/dde.h:
 
@@ -384,10 +414,6 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_timeval.h:
 
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/stringapiset.h:
-
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/rpcnterr.h:
-
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/dpapi.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/ddeml.h:
@@ -412,13 +438,13 @@ D:/trae/project/src/main.c:
 
 D:/trae/project/include/graph_shortest.h:
 
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/ioapiset.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/realtimeapiset.h:
+
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/malloc.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/interlockedapi.h:
-
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_mingw_off_t.h:
-
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/debugapi.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/corecrt_wstdlib.h:
 
@@ -427,8 +453,6 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/wow64apiset.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/bcrypt.h:
-
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/rpcnsip.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/errno.h:
 
@@ -447,6 +471,10 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/rpcnsi.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_mingw_secapi.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_mingw_off_t.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/debugapi.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/_mingw.h:
 
@@ -476,15 +504,21 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/propidl.h:
 
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/driverspecs.h:
-
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/limits.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/driverspecs.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/sdks/_mingw_ddk.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/consoleapi.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/handleapi.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/winsmcrd.h:
+
+D:/trae/project/include/graph_io.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/memoryapi.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/sec_api/stdlib_s.h:
 
@@ -504,9 +538,9 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/joystickapi.h:
 
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/corecrt.h:
-
 D:/trae/project/include/graph_mst.h:
+
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/corecrt.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/string.h:
 
@@ -516,15 +550,11 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/lib/gcc/i686-w64-mingw32/15.2.0/include/mm_malloc.h:
 
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/memoryapi.h:
-
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/lib/gcc/i686-w64-mingw32/15.2.0/include/limits.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/lzexpand.h:
 
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/ioapiset.h:
-
-D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/realtimeapiset.h:
+D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/errhandlingapi.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/psdk_inc/_xmitfile.h:
 
@@ -631,6 +661,8 @@ D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/sdkddkver.h:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/pshpack1.h:
+
+D:/trae/project/src/graph_io.c:
 
 D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/pshpack8.h:
 

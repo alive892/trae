@@ -1,4 +1,5 @@
 #include "graph.h"
+#include "graph_io.h"
 #include "graph_algo.h"
 #include "graph_shortest.h"
 #include "graph_mst.h"
@@ -23,6 +24,9 @@ void printMenu() {
     printf(" 11. Floyd 全源最短路径\n");
     printf(" 12. Prim 最小生成树\n");
     printf(" 13. Kruskal 最小生成树\n");
+    printf(" 14. 保存景区图\n");
+    printf(" 15. 加载景区图\n");
+    printf(" 16. 导出 DOT 格式\n");
     printf("  0. 退出系统\n");
     printf("========================================\n");
     printf("请选择: ");
@@ -111,6 +115,21 @@ int main() {
                 break;
             case 13:
                 kruskalMST(&g);       // ✅ 一个参数
+                break;
+            case 14:
+                printf("请输入保存文件名（如 graph.txt）: ");
+                scanf("%s", name);  // 复用 name 变量
+                saveGraph(&g, name);
+                break;
+            case 15:
+                printf("请输入加载文件名: ");
+                scanf("%s", name);
+                loadGraph(&g, name);
+                break;
+             case 16:
+                printf("请输入 DOT 文件名（如 graph.dot）: ");
+                scanf("%s", name);
+                exportDOT(&g, name);
                 break;
             case 0:
                 printf("感谢使用景区规划系统，再见！\n");

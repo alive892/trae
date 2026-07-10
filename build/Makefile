@@ -152,6 +152,78 @@ src/graph.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph.c.s
 .PHONY : src/graph.c.s
 
+src/graph_algo.obj: src/graph_algo.c.obj
+.PHONY : src/graph_algo.obj
+
+# target to build an object file
+src/graph_algo.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_algo.c.obj
+.PHONY : src/graph_algo.c.obj
+
+src/graph_algo.i: src/graph_algo.c.i
+.PHONY : src/graph_algo.i
+
+# target to preprocess a source file
+src/graph_algo.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_algo.c.i
+.PHONY : src/graph_algo.c.i
+
+src/graph_algo.s: src/graph_algo.c.s
+.PHONY : src/graph_algo.s
+
+# target to generate assembly for a file
+src/graph_algo.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_algo.c.s
+.PHONY : src/graph_algo.c.s
+
+src/graph_mst.obj: src/graph_mst.c.obj
+.PHONY : src/graph_mst.obj
+
+# target to build an object file
+src/graph_mst.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_mst.c.obj
+.PHONY : src/graph_mst.c.obj
+
+src/graph_mst.i: src/graph_mst.c.i
+.PHONY : src/graph_mst.i
+
+# target to preprocess a source file
+src/graph_mst.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_mst.c.i
+.PHONY : src/graph_mst.c.i
+
+src/graph_mst.s: src/graph_mst.c.s
+.PHONY : src/graph_mst.s
+
+# target to generate assembly for a file
+src/graph_mst.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_mst.c.s
+.PHONY : src/graph_mst.c.s
+
+src/graph_shortest.obj: src/graph_shortest.c.obj
+.PHONY : src/graph_shortest.obj
+
+# target to build an object file
+src/graph_shortest.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_shortest.c.obj
+.PHONY : src/graph_shortest.c.obj
+
+src/graph_shortest.i: src/graph_shortest.c.i
+.PHONY : src/graph_shortest.i
+
+# target to preprocess a source file
+src/graph_shortest.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_shortest.c.i
+.PHONY : src/graph_shortest.c.i
+
+src/graph_shortest.s: src/graph_shortest.c.s
+.PHONY : src/graph_shortest.s
+
+# target to generate assembly for a file
+src/graph_shortest.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\graph_app.dir\build.make CMakeFiles/graph_app.dir/src/graph_shortest.c.s
+.PHONY : src/graph_shortest.c.s
+
 src/main.obj: src/main.c.obj
 .PHONY : src/main.obj
 
@@ -188,6 +260,15 @@ help:
 	@echo ... src/graph.obj
 	@echo ... src/graph.i
 	@echo ... src/graph.s
+	@echo ... src/graph_algo.obj
+	@echo ... src/graph_algo.i
+	@echo ... src/graph_algo.s
+	@echo ... src/graph_mst.obj
+	@echo ... src/graph_mst.i
+	@echo ... src/graph_mst.s
+	@echo ... src/graph_shortest.obj
+	@echo ... src/graph_shortest.i
+	@echo ... src/graph_shortest.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s

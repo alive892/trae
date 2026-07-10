@@ -1,5 +1,7 @@
 CMakeFiles/graph_app.dir/src/main.c.obj: D:\trae\project\src\main.c \
- D:/trae/project/include/graph.h \
+ D:/trae/project/include/graph.h D:/trae/project/include/graph_algo.h \
+ D:/trae/project/include/graph.h D:/trae/project/include/graph_shortest.h \
+ D:/trae/project/include/graph_mst.h \
  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/stdio.h \
  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/corecrt_stdio_config.h \
  D:/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4/mingw32/i686-w64-mingw32/include/corecrt.h \

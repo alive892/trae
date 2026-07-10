@@ -101,21 +101,72 @@ CMakeFiles/graph_app.dir/src/graph.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/graph_app.dir/src/graph.c.s"
 	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S D:\trae\project\src\graph.c -o CMakeFiles\graph_app.dir\src\graph.c.s
 
+CMakeFiles/graph_app.dir/src/graph_algo.c.obj: CMakeFiles/graph_app.dir/flags.make
+CMakeFiles/graph_app.dir/src/graph_algo.c.obj: CMakeFiles/graph_app.dir/includes_C.rsp
+CMakeFiles/graph_app.dir/src/graph_algo.c.obj: D:/trae/project/src/graph_algo.c
+CMakeFiles/graph_app.dir/src/graph_algo.c.obj: CMakeFiles/graph_app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\trae\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/graph_app.dir/src/graph_algo.c.obj"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/graph_app.dir/src/graph_algo.c.obj -MF CMakeFiles\graph_app.dir\src\graph_algo.c.obj.d -o CMakeFiles\graph_app.dir\src\graph_algo.c.obj -c D:\trae\project\src\graph_algo.c
+
+CMakeFiles/graph_app.dir/src/graph_algo.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/graph_app.dir/src/graph_algo.c.i"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E D:\trae\project\src\graph_algo.c > CMakeFiles\graph_app.dir\src\graph_algo.c.i
+
+CMakeFiles/graph_app.dir/src/graph_algo.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/graph_app.dir/src/graph_algo.c.s"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S D:\trae\project\src\graph_algo.c -o CMakeFiles\graph_app.dir\src\graph_algo.c.s
+
+CMakeFiles/graph_app.dir/src/graph_shortest.c.obj: CMakeFiles/graph_app.dir/flags.make
+CMakeFiles/graph_app.dir/src/graph_shortest.c.obj: CMakeFiles/graph_app.dir/includes_C.rsp
+CMakeFiles/graph_app.dir/src/graph_shortest.c.obj: D:/trae/project/src/graph_shortest.c
+CMakeFiles/graph_app.dir/src/graph_shortest.c.obj: CMakeFiles/graph_app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\trae\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/graph_app.dir/src/graph_shortest.c.obj"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/graph_app.dir/src/graph_shortest.c.obj -MF CMakeFiles\graph_app.dir\src\graph_shortest.c.obj.d -o CMakeFiles\graph_app.dir\src\graph_shortest.c.obj -c D:\trae\project\src\graph_shortest.c
+
+CMakeFiles/graph_app.dir/src/graph_shortest.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/graph_app.dir/src/graph_shortest.c.i"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E D:\trae\project\src\graph_shortest.c > CMakeFiles\graph_app.dir\src\graph_shortest.c.i
+
+CMakeFiles/graph_app.dir/src/graph_shortest.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/graph_app.dir/src/graph_shortest.c.s"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S D:\trae\project\src\graph_shortest.c -o CMakeFiles\graph_app.dir\src\graph_shortest.c.s
+
+CMakeFiles/graph_app.dir/src/graph_mst.c.obj: CMakeFiles/graph_app.dir/flags.make
+CMakeFiles/graph_app.dir/src/graph_mst.c.obj: CMakeFiles/graph_app.dir/includes_C.rsp
+CMakeFiles/graph_app.dir/src/graph_mst.c.obj: D:/trae/project/src/graph_mst.c
+CMakeFiles/graph_app.dir/src/graph_mst.c.obj: CMakeFiles/graph_app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\trae\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/graph_app.dir/src/graph_mst.c.obj"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/graph_app.dir/src/graph_mst.c.obj -MF CMakeFiles\graph_app.dir\src\graph_mst.c.obj.d -o CMakeFiles\graph_app.dir\src\graph_mst.c.obj -c D:\trae\project\src\graph_mst.c
+
+CMakeFiles/graph_app.dir/src/graph_mst.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/graph_app.dir/src/graph_mst.c.i"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E D:\trae\project\src\graph_mst.c > CMakeFiles\graph_app.dir\src\graph_mst.c.i
+
+CMakeFiles/graph_app.dir/src/graph_mst.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/graph_app.dir/src/graph_mst.c.s"
+	D:\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\mingw32\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S D:\trae\project\src\graph_mst.c -o CMakeFiles\graph_app.dir\src\graph_mst.c.s
+
 # Object files for target graph_app
 graph_app_OBJECTS = \
 "CMakeFiles/graph_app.dir/src/main.c.obj" \
-"CMakeFiles/graph_app.dir/src/graph.c.obj"
+"CMakeFiles/graph_app.dir/src/graph.c.obj" \
+"CMakeFiles/graph_app.dir/src/graph_algo.c.obj" \
+"CMakeFiles/graph_app.dir/src/graph_shortest.c.obj" \
+"CMakeFiles/graph_app.dir/src/graph_mst.c.obj"
 
 # External object files for target graph_app
 graph_app_EXTERNAL_OBJECTS =
 
 bin/graph_app.exe: CMakeFiles/graph_app.dir/src/main.c.obj
 bin/graph_app.exe: CMakeFiles/graph_app.dir/src/graph.c.obj
+bin/graph_app.exe: CMakeFiles/graph_app.dir/src/graph_algo.c.obj
+bin/graph_app.exe: CMakeFiles/graph_app.dir/src/graph_shortest.c.obj
+bin/graph_app.exe: CMakeFiles/graph_app.dir/src/graph_mst.c.obj
 bin/graph_app.exe: CMakeFiles/graph_app.dir/build.make
 bin/graph_app.exe: CMakeFiles/graph_app.dir/linkLibs.rsp
 bin/graph_app.exe: CMakeFiles/graph_app.dir/objects1.rsp
 bin/graph_app.exe: CMakeFiles/graph_app.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\trae\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C executable bin\graph_app.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\trae\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking C executable bin\graph_app.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\graph_app.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

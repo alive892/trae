@@ -1,6 +1,12 @@
 file(REMOVE_RECURSE
   "CMakeFiles/graph_app.dir/src/graph.c.obj"
   "CMakeFiles/graph_app.dir/src/graph.c.obj.d"
+  "CMakeFiles/graph_app.dir/src/graph_algo.c.obj"
+  "CMakeFiles/graph_app.dir/src/graph_algo.c.obj.d"
+  "CMakeFiles/graph_app.dir/src/graph_mst.c.obj"
+  "CMakeFiles/graph_app.dir/src/graph_mst.c.obj.d"
+  "CMakeFiles/graph_app.dir/src/graph_shortest.c.obj"
+  "CMakeFiles/graph_app.dir/src/graph_shortest.c.obj.d"
   "CMakeFiles/graph_app.dir/src/main.c.obj"
   "CMakeFiles/graph_app.dir/src/main.c.obj.d"
   "bin/graph_app.exe"

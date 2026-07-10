@@ -10,5 +10,23 @@
   "command": "D:\\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\\mingw32\\bin\\gcc.exe  @CMakeFiles/graph_app.dir/includes_C.rsp -g -std=gnu99 -o CMakeFiles\\graph_app.dir\\src\\graph.c.obj -c D:\\trae\\project\\src\\graph.c",
   "file": "D:/trae/project/src/graph.c",
   "output": "CMakeFiles/graph_app.dir/src/graph.c.obj"
+},
+{
+  "directory": "D:/trae/build",
+  "command": "D:\\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\\mingw32\\bin\\gcc.exe  @CMakeFiles/graph_app.dir/includes_C.rsp -g -std=gnu99 -o CMakeFiles\\graph_app.dir\\src\\graph_algo.c.obj -c D:\\trae\\project\\src\\graph_algo.c",
+  "file": "D:/trae/project/src/graph_algo.c",
+  "output": "CMakeFiles/graph_app.dir/src/graph_algo.c.obj"
+},
+{
+  "directory": "D:/trae/build",
+  "command": "D:\\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\\mingw32\\bin\\gcc.exe  @CMakeFiles/graph_app.dir/includes_C.rsp -g -std=gnu99 -o CMakeFiles\\graph_app.dir\\src\\graph_shortest.c.obj -c D:\\trae\\project\\src\\graph_shortest.c",
+  "file": "D:/trae/project/src/graph_shortest.c",
+  "output": "CMakeFiles/graph_app.dir/src/graph_shortest.c.obj"
+},
+{
+  "directory": "D:/trae/build",
+  "command": "D:\\winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r4\\mingw32\\bin\\gcc.exe  @CMakeFiles/graph_app.dir/includes_C.rsp -g -std=gnu99 -o CMakeFiles\\graph_app.dir\\src\\graph_mst.c.obj -c D:\\trae\\project\\src\\graph_mst.c",
+  "file": "D:/trae/project/src/graph_mst.c",
+  "output": "CMakeFiles/graph_app.dir/src/graph_mst.c.obj"
 }
 ]

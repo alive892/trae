@@ -8,6 +8,9 @@ include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include)
 set(SOURCES
     src/main.c
     src/graph.c
+    src/graph_algo.c
+    src/graph_shortest.c
+    src/graph_mst.c
 )
 
 add_executable(graph_app ${SOURCES})

@@ -35,7 +35,7 @@ void printMenu() {
 int main() {
     SetConsoleOutputCP(65001);
     SetConsoleCP(65001);
-
+    
     GraphList g;
     initGraph(&g);
 
